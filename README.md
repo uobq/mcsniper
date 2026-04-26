@@ -1,6 +1,6 @@
 # MC User Sniper
 
-Just a small thing that checks if Minecraft (Java) usernames look "free" by asking Mojang's public API. No account needed. Don't treat it as gospel—Mojang has extra rules, cooldowns, all that.
+Just a small thing that checks if Minecraft (Java) usernames look "free" by asking Mojang's public API. No account needed.
 
 **Run the interactive checker (random names, saves hits to `output.txt`):**
 ```bash
